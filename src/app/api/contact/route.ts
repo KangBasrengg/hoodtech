@@ -27,7 +27,7 @@ export async function POST(request: Request) {
     // Compose email
     const mailOptions = {
       from: `"Hoodtech Contact Form" <${process.env.SMTP_USER || "noreply@hoodtech.my.id"}>`,
-      to: process.env.CONTACT_TO || "admin@hoodtech.my.id",
+      to: process.env.CONTACT_TO || "hoodtechnology09@gmail.com",
       replyTo: email,
       subject: `[Hoodtech] Pesan Baru dari ${name}`,
       html: `

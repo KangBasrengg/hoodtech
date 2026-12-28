@@ -63,8 +63,8 @@ export default function Footer() {
           <h4 className="text-fg-primary font-bold mb-4 font-mono">./contact</h4>
           <ul className="flex flex-col gap-2 text-fg-muted text-sm font-mono">
             <li>
-              <a href="mailto:admin@hoodtech.my.id" className="hover:text-brand transition-colors">
-                ├── admin@hoodtech.my.id
+              <a href="mailto:hoodtechnology09@gmail.com" className="hover:text-brand transition-colors">
+                ├── hoodtechnology09@gmail.com
               </a>
             </li>
             <li>
