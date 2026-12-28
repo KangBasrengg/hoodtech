@@ -20,14 +20,14 @@ interface ProjectItem {
 
 const projects: ProjectItem[] = [
   {
-    title: "konsultan-ai.com",
+    title: "KonsultanAI",
     desc: "Platform SaaS AI Legal-Tech unggulan untuk otomatisasi dokumen hukum dan konsultasi instan berbasis OpenAI API, terintegrasi Midtrans Payment Gateway dan Supabase.",
     problem: "Konsultasi hukum konvensional berbiaya mahal dan lambat, serta kebutuhan integrasi sistem pembayaran langganan dan pembuatan dokumen hukum yang aman.",
     solution: "Mengintegrasikan OpenAI API dengan RAG khusus KUHP Indonesia, sistem checkout otomatis Midtrans Payment Gateway, serta arsitektur cloud Supabase.",
     impact: "Mempercepat draf dokumen hukum 5x lebih cepat, memproses transaksi langganan otomatis, dan memangkas biaya konsultasi awal hingga 80%.",
     tags: ["Next.js", "OpenAI", "Midtrans", "Supabase"],
     github: "https://github.com/KangBasrengg/KonsultanAI",
-    demo: "https://konsultan-ai.com",
+    demo: "https://konsultan-ai.vercel.app",
   },
   {
     title: "AI Interview Platform",

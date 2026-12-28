@@ -6,6 +6,7 @@ import { CheckSquare, Terminal, X, ChevronRight, ExternalLink } from "lucide-rea
 import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
 import nurilImg from "./img/MuhammadNurilHuda.jpg";
+import { SITE_HOST } from "@/lib/site";
 
 export default function About() {
   const { t } = useLanguage();
@@ -193,7 +194,7 @@ export default function About() {
                       <h3 className="text-brand font-bold mb-4 border-b border-border-subtle pb-1 inline-block pr-4 uppercase tracking-wider">## Contact</h3>
                       <ul className="space-y-3 text-fg-muted break-all text-xs md:text-sm">
                         <li className="flex flex-col"><span className="text-fg-primary">tel:</span> +62 81227285146</li>
-                        <li className="flex flex-col"><span className="text-fg-primary">web:</span> hoodtech.my.id</li>
+                        <li className="flex flex-col"><span className="text-fg-primary">web:</span> {SITE_HOST}</li>
                         <li className="flex flex-col"><span className="text-fg-primary">email:</span> muhammadnuril155@gmail.com</li>
                         <li className="flex flex-col"><span className="text-fg-primary">github:</span> github.com/KangBasrengg</li>
                         <li className="flex flex-col"><span className="text-fg-primary">addr:</span> Jl. bukit seruni I/81b Semarang</li>

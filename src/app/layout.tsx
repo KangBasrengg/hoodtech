@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { LanguageProvider } from "@/context/LanguageContext";
+import { SITE_URL } from "@/lib/site";
 
 const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
@@ -9,7 +10,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://hoodtech.my.id"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Hoodtech - We write code. We ship products.",
     template: "%s | Hoodtech"
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "id_ID",
-    url: "https://hoodtech.my.id",
+    url: SITE_URL,
     title: "Hoodtech - Premium Software Agency",
     description: "Membangun ekosistem digital yang scalable, modern, dan andal untuk startup dan enterprise.",
     siteName: "Hoodtech",
